@@ -1,0 +1,40 @@
+{
+  "name": "ue_assistance",
+  "version": "1.0.0",
+  "main": "out/main/main.js",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "start": "electron-vite preview",
+    "format": "prettier --write ."
+  },
+  "dependencies": {
+    "@electron-toolkit/preload": "^3.0.2",
+    "@electron-toolkit/utils": "^4.0.0",
+    "dotenv": "^17.2.3",
+    "electron": "^39.2.3",
+    "electron-store": "^11.0.2",
+    "electron-vite": "^4.0.1",
+    "fast-glob": "^3.3.3",
+    "flexsearch": "^0.8.212",
+    "fs-extra": "^11.3.2",
+    "lowdb": "^7.0.1",
+    "openai": "^6.9.1",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "uuid": "^13.0.0"
+  },
+  "devDependencies": {
+    "@types/flexsearch": "^0.7.6",
+    "@types/node": "^24.10.1",
+    "@types/react": "^19.2.6",
+    "@types/react-dom": "^19.2.3",
+    "@types/uuid": "^10.0.0",
+    "@vitejs/plugin-react": "^5.1.1",
+    "concurrently": "^9.2.1",
+    "cross-env": "^10.1.0",
+    "electron-builder": "^26.0.12",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.4"
+  }
+}
